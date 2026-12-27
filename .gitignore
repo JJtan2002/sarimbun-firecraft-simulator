@@ -1,0 +1,28 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Local environment & editor files
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Windows PowerShell sandbox cache (if created in project root)
+Microsoft/
+
+# Heavy raw 3D photogrammetry scans (keep compressed outputs in public/models/)
+raw_models/*.glb
+raw_models/*.gltf
+raw_models/*.fbx
+raw_models/*.obj
+
+# Private campsite reference photos (PDPA / youth safeguarding — never commit raw camp photos)
+reference/sarimbun/*.jpg
+reference/sarimbun/*.jpeg
+reference/sarimbun/*.png
+reference/sarimbun/*.webp
+reference/sarimbun/*.heic
